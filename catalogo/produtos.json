@@ -9,5 +9,306 @@
   "endereco": "Bom Retiro – São Paulo",
   "cnpj": ""
  },
- "produtos": []
+ "produtos": [
+  {
+   "ref": "L01",
+   "nome": "Conjunto blusa e bermuda",
+   "categoria": "Conjuntos",
+   "pecas": [
+    {
+     "n": "Blusa com manga",
+     "p": 65
+    },
+    {
+     "n": "Bermuda",
+     "p": 69
+    }
+   ],
+   "preco": 134,
+   "cores": [
+    {
+     "nome": "Bege",
+     "hex": "#d8cdb8"
+    }
+   ],
+   "fotos": [
+    "img/l01.jpg"
+   ]
+  },
+  {
+   "ref": "L02",
+   "nome": "Blusa listrada e saia midi",
+   "categoria": "Saias",
+   "pecas": [
+    {
+     "n": "Blusa com manga",
+     "p": 65
+    },
+    {
+     "n": "Saia",
+     "p": 69
+    }
+   ],
+   "preco": 134,
+   "cores": [
+    {
+     "nome": "Marrom listrado",
+     "hex": "#7a3e2b"
+    }
+   ],
+   "fotos": [
+    "img/l02.jpg"
+   ]
+  },
+  {
+   "ref": "L03",
+   "nome": "Blusa gola polo listrada e calça",
+   "categoria": "Calças",
+   "pecas": [
+    {
+     "n": "Blusa sem manga",
+     "p": 59
+    },
+    {
+     "n": "Calça",
+     "p": 89
+    }
+   ],
+   "preco": 148,
+   "cores": [
+    {
+     "nome": "Terracota listrado",
+     "hex": "#a85a46"
+    }
+   ],
+   "fotos": [
+    "img/l03.jpg"
+   ]
+  },
+  {
+   "ref": "L04",
+   "nome": "Regata listrada e shorts",
+   "categoria": "Shorts",
+   "pecas": [
+    {
+     "n": "Blusa sem manga",
+     "p": 59
+    },
+    {
+     "n": "Shorts",
+     "p": 69
+    }
+   ],
+   "preco": 128,
+   "cores": [
+    {
+     "nome": "Marrom listrado",
+     "hex": "#7a3e2b"
+    }
+   ],
+   "fotos": [
+    "img/l04.jpg"
+   ]
+  },
+  {
+   "ref": "L05",
+   "nome": "Conjunto listrado blusa e saia plissada",
+   "categoria": "Saias",
+   "pecas": [
+    {
+     "n": "Blusa com manga",
+     "p": 65
+    },
+    {
+     "n": "Saia",
+     "p": 69
+    }
+   ],
+   "preco": 134,
+   "cores": [
+    {
+     "nome": "Terracota listrado",
+     "hex": "#a85a46"
+    },
+    {
+     "nome": "Preto listrado",
+     "hex": "#1d1d1d"
+    }
+   ],
+   "fotos": [
+    "img/l05.jpg"
+   ]
+  },
+  {
+   "ref": "L06",
+   "nome": "Conjunto colete e shorts",
+   "categoria": "Shorts",
+   "pecas": [
+    {
+     "n": "Colete",
+     "p": 59
+    },
+    {
+     "n": "Shorts",
+     "p": 69
+    }
+   ],
+   "preco": 128,
+   "cores": [
+    {
+     "nome": "Azul claro",
+     "hex": "#a9cde4"
+    }
+   ],
+   "fotos": [
+    "img/l06.jpg"
+   ]
+  },
+  {
+   "ref": "L07",
+   "nome": "Conjunto listrado blusa e calça",
+   "categoria": "Calças",
+   "pecas": [
+    {
+     "n": "Blusa com manga",
+     "p": 65
+    },
+    {
+     "n": "Calça",
+     "p": 89
+    }
+   ],
+   "preco": 154,
+   "cores": [
+    {
+     "nome": "Café listrado",
+     "hex": "#5e2e24"
+    }
+   ],
+   "fotos": [
+    "img/l07.jpg"
+   ]
+  },
+  {
+   "ref": "L08",
+   "nome": "Camisa com pregas e calça pantalona",
+   "categoria": "Calças",
+   "pecas": [
+    {
+     "n": "Blusa com manga",
+     "p": 65
+    },
+    {
+     "n": "Calça",
+     "p": 89
+    }
+   ],
+   "preco": 154,
+   "cores": [
+    {
+     "nome": "Off-white",
+     "hex": "#f1ece2"
+    }
+   ],
+   "fotos": [
+    "img/l08.jpg"
+   ]
+  },
+  {
+   "ref": "L09",
+   "nome": "Camisa sem manga e calça pantalona",
+   "categoria": "Calças",
+   "pecas": [
+    {
+     "n": "Blusa sem manga",
+     "p": 59
+    },
+    {
+     "n": "Calça",
+     "p": 89
+    }
+   ],
+   "preco": 148,
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#c8202a"
+    }
+   ],
+   "fotos": [
+    "img/l09.jpg"
+   ]
+  },
+  {
+   "ref": "L10",
+   "nome": "Colete com botões e calça pantalona",
+   "categoria": "Calças",
+   "pecas": [
+    {
+     "n": "Colete",
+     "p": 59
+    },
+    {
+     "n": "Calça",
+     "p": 89
+    }
+   ],
+   "preco": 148,
+   "cores": [
+    {
+     "nome": "Azul claro",
+     "hex": "#a9cde4"
+    }
+   ],
+   "fotos": [
+    "img/l10.jpg"
+   ]
+  },
+  {
+   "ref": "L11",
+   "nome": "Blusa peplum com pregas e shorts",
+   "categoria": "Shorts",
+   "pecas": [
+    {
+     "n": "Blusa sem manga",
+     "p": 59
+    },
+    {
+     "n": "Shorts",
+     "p": 69
+    }
+   ],
+   "preco": 128,
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#e8a7a9"
+    }
+   ],
+   "fotos": [
+    "img/l11.jpg"
+   ]
+  },
+  {
+   "ref": "L12",
+   "nome": "Vestido reto com vivo",
+   "categoria": "Vestidos",
+   "pecas": [
+    {
+     "n": "Vestido",
+     "p": 89
+    }
+   ],
+   "preco": 89,
+   "cores": [
+    {
+     "nome": "Bege",
+     "hex": "#d8cdb8"
+    }
+   ],
+   "fotos": [
+    "img/l12.jpg"
+   ]
+  }
+ ]
 }

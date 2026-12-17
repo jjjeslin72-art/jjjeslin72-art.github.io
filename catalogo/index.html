@@ -95,20 +95,20 @@ const wa=t=>{const n=String(D.config.whatsapp||"").replace(/\D/g,"");return "htt
 
 function info(){const c=D.config,rows=[["Pedido mínimo",c.minimo],["Pagamento",c.pagamento],["Envio",c.envio],["Endereço",c.endereco]].filter(r=>r[1]);
 $("info").innerHTML=rows.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join("");
-$("waTop").href=wa("Olá! Vi o catálogo da CLICK e quero fazer um pedido.");
-$("foot").textContent=(c.cnpj?c.cnpj+" · ":"")+"Preços de atacado. Fotos ilustrativas; cores podem variar levemente.";}
+if(String(c.whatsapp||"").replace(/\D/g,"").length>=10)$("waTop").href=wa("Olá! Vi o catálogo da CLICK e quero fazer um pedido.");else $("waTop").style.display="none";
+$("foot").textContent=(c.cnpj?c.cnpj+" · ":"")+"Preços de atacado. Peças vendidas avulsas ou em conjunto. Fotos ilustrativas; cores podem variar levemente.";}
 function cats(){const cs=[...new Set(D.produtos.map(p=>p.categoria).filter(Boolean))];
 $("cats").innerHTML=["",...cs].map(x=>`<button data-c="${esc(x)}" aria-pressed="${x===cat}">${x?esc(x):"Todos"}</button>`).join("");}
 function grid(){const ps=D.produtos.filter(p=>!cat||p.categoria===cat);
-$("grid").innerHTML=ps.length?ps.map(p=>`<button class="card" data-r="${esc(p.ref)}"><div class="ph">${p.fotos&&p.fotos[0]?`<img loading="lazy" src="${esc(p.fotos[0])}" alt="${esc(p.nome)}">`:""}<span class="ref">${esc(p.ref)}</span></div><p class="nm">${esc(p.nome)}</p><span class="pr">${brl(p.preco)}</span><div class="dots">${(p.cores||[]).map(c=>`<i style="background:${/^#[0-9a-f]{3,8}$/i.test(c.hex)?c.hex:"#ccc"}" title="${esc(c.nome)}"></i>`).join("")}</div></button>`).join(""):'<div class="empty">Novidades chegando em breve. Fale com a gente no WhatsApp!</div>';}
+$("grid").innerHTML=ps.length?ps.map(p=>`<button class="card" data-r="${esc(p.ref)}"><div class="ph">${p.fotos&&p.fotos[0]?`<img loading="lazy" src="${esc(p.fotos[0])}" alt="${esc(p.nome)}">`:""}<span class="ref">${esc(p.ref)}</span></div><p class="nm">${esc(p.nome)}</p><span class="pr">${(p.pecas||[]).length>1?"Conjunto ":""}${brl(p.preco)}</span>${(p.pecas||[]).length>1?`<br><small style="color:var(--mute)">Peças avulsas a partir de ${brl(Math.min(...p.pecas.map(x=>x.p)))}</small>`:""}<div class="dots">${(p.cores||[]).map(c=>`<i style="background:${/^#[0-9a-f]{3,8}$/i.test(c.hex)?c.hex:"#ccc"}" title="${esc(c.nome)}"></i>`).join("")}</div></button>`).join(""):'<div class="empty">Novidades chegando em breve. Fale com a gente no WhatsApp!</div>';}
 function bar(){const q=cart.reduce((a,x)=>a+x.q,0),t=cart.reduce((a,x)=>a+x.q*x.p,0);$("bar").style.display=q?"block":"none";$("barTxt").textContent=`${q} peça${q>1?"s":""} · ${brl(t)}`}
 function open(ref){const p=D.produtos.find(x=>x.ref===ref);if(!p)return;
-$("dlgIn").innerHTML=`<div class="gal">${(p.fotos||[]).map(f=>`<img src="${esc(f)}" alt="${esc(p.nome)}">`).join("")}</div><div class="dt"><h2>${esc(p.nome)}</h2><p><b>Ref. ${esc(p.ref)}</b>${p.tecido?" · "+esc(p.tecido):""}</p><p class="pr" style="font-size:22px">${brl(p.preco)}</p>${p.tamanhos?`<p>Tamanhos: ${esc(p.tamanhos)}</p>`:""}${p.obs?`<p>${esc(p.obs)}</p>`:""}
-<label>Cor<select id="sc">${(p.cores||[{nome:"Única"}]).map(c=>`<option>${esc(c.nome)}</option>`).join("")}</select></label>
+$("dlgIn").innerHTML=`<div class="gal">${(p.fotos||[]).map(f=>`<img src="${esc(f)}" alt="${esc(p.nome)}">`).join("")}</div><div class="dt"><h2>${esc(p.nome)}</h2><p><b>Ref. ${esc(p.ref)}</b>${p.tecido?" · "+esc(p.tecido):""}</p><p class="pr" style="font-size:22px">${(p.pecas||[]).length>1?"Conjunto ":""}${brl(p.preco)}</p>${(p.pecas||[]).length>1?`<p>${p.pecas.map(x=>esc(x.n)+" "+brl(x.p)).join(" · ")}</p>`:""}${p.tamanhos?`<p>Tamanhos: ${esc(p.tamanhos)}</p>`:""}${p.obs?`<p>${esc(p.obs)}</p>`:""}
+${(p.pecas||[]).length>1?`<label>Peça<select id="sp"><option value="-1">Conjunto completo · ${brl(p.preco)}</option>${p.pecas.map((x,i)=>`<option value="${i}">${esc(x.n)} · ${brl(x.p)}</option>`).join("")}</select></label>`:""}<label>Cor<select id="sc">${(p.cores||[{nome:"Única"}]).map(c=>`<option>${esc(c.nome)}</option>`).join("")}</select></label>
 <label>Quantidade (peças)<input id="sq" type="number" min="1" value="${Number(p.grade)||1}" inputmode="numeric"></label>
 <div class="row"><button class="btn ghost" id="cl">Fechar</button><button class="btn" id="add">Adicionar ao pedido</button></div></div>`;
 $("dlg").showModal();$("cl").onclick=()=>$("dlg").close();
-$("add").onclick=()=>{const q=Math.max(1,parseInt($("sq").value)||1),c=$("sc").value,i=cart.findIndex(x=>x.r===p.ref&&x.c===c);if(i>=0)cart[i].q+=q;else cart.push({r:p.ref,n:p.nome,c,q,p:Number(p.preco)||0});save();bar();$("dlg").close()};}
+$("add").onclick=()=>{const q=Math.max(1,parseInt($("sq").value)||1),c=$("sc").value,si=$("sp")?+$("sp").value:-1,pc=si>=0?p.pecas[si]:null,nm=pc?pc.n:((p.pecas||[]).length>1?"Conjunto "+p.nome:p.nome),pr=pc?pc.p:(Number(p.preco)||0),i=cart.findIndex(x=>x.r===p.ref&&x.c===c&&x.n===nm);if(i>=0)cart[i].q+=q;else cart.push({r:p.ref,n:nm,c,q,p:pr});save();bar();$("dlg").close()};}
 function showCart(){const t=cart.reduce((a,x)=>a+x.q*x.p,0),q=cart.reduce((a,x)=>a+x.q,0);
 $("cartList").innerHTML=cart.map((x,i)=>`<li><span>${esc(x.r)} · ${esc(x.n)} · ${esc(x.c)}<br><small>${x.q} × ${brl(x.p)}</small></span><button class="ghost" data-i="${i}" style="border:0;border-radius:8px;min-height:40px;padding:0 10px" aria-label="Remover">✕</button></li>`).join("");
 $("cartTot").innerHTML=`<b>Total: ${q} peças · ${brl(t)}</b>`;
@@ -118,7 +118,7 @@ $("cartDlg").showModal()}
 $("cartList").onclick=e=>{const b=e.target.closest("button[data-i]");if(!b)return;cart.splice(+b.dataset.i,1);save();bar();cart.length?showCart():$("cartDlg").close()};
 $("seeCart").onclick=showCart;$("closeCart").onclick=()=>$("cartDlg").close();
 $("sendCart").onclick=()=>{const t=cart.reduce((a,x)=>a+x.q*x.p,0),q=cart.reduce((a,x)=>a+x.q,0),s=$("shopName").value.trim();
-const txt=["Olá! Quero fazer este pedido do catálogo CLICK:"+(s?"\nLoja: "+s:""),"",...cart.map(x=>`• Ref. ${x.r} – ${x.n} – ${x.c}: ${x.q} pç`),"",`Total: ${q} peças · ${brl(t)}`].join("\n");location.href=wa(txt)};
+const txt=["Olá! Quero fazer este pedido do catálogo CLICK:"+(s?"\nLoja: "+s:""),"",...cart.map(x=>`• Ref. ${x.r} – ${x.n} – ${x.c}: ${x.q} pç`),"",`Total: ${q} peças · ${brl(t)}`].join("\n");if(String(D.config.whatsapp||"").replace(/\D/g,"").length<10){$("cartWarn").textContent="WhatsApp ainda não configurado. Chame a gente pelo Instagram @modas.click_.";return}location.href=wa(txt)};
 $("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;cats();grid()};
 $("grid").onclick=e=>{const b=e.target.closest(".card");if(b)open(b.dataset.r)};
 fetch("produtos.json?v="+Date.now()).then(r=>r.json()).then(d=>{D=d;D.produtos=D.produtos||[];D.config=D.config||{};info();cats();grid();bar()}).catch(()=>{$("grid").innerHTML='<div class="empty">Não foi possível carregar o catálogo. Tente de novo.</div>'});

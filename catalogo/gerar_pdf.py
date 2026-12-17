@@ -27,7 +27,7 @@ def fit(c, img_path, x, y, w, h):
     dw, dh = iw * s, ih * s
     c.saveState()
     p = c.beginPath(); p.roundRect(x, y, w, h, 3 * mm); c.clipPath(p, stroke=0, fill=0)
-    c.drawImage(im, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh)
+    c.drawImage(im, x + (w - dw) / 2, y + h - dh, dw, dh)  # topo alinhado (não corta a cabeça)
     c.restoreState()
 
 
@@ -71,18 +71,21 @@ def main(base):
         col, row = k % 2, k // 2
         x = m + col * (cw + gap)
         top = H - m - 6 * mm - row * (ch + gap)
-        ph = ch - 24 * mm
+        ph = ch - 26 * mm
         foto = (p.get("fotos") or [None])[0]
         if foto:
             fit(c, os.path.join(base, foto), x, top - ph, cw, ph)
         c.setFillColorRGB(*BR); c.setFont("Helvetica-Bold", 11)
         c.drawString(x, top - ph - 6 * mm, f"Ref. {p.get('ref', '')} · {p.get('nome', '')}"[:60])
+        pecas = p.get("pecas") or []
         c.setFillColorRGB(*EM); c.setFont("Helvetica-Bold", 13)
-        c.drawString(x, top - ph - 12 * mm, brl(p.get("preco")))
+        c.drawString(x, top - ph - 12 * mm, ("Conjunto " if len(pecas) > 1 else "") + brl(p.get("preco")))
         c.setFillColorRGB(*MUTE); c.setFont("Helvetica", 9)
+        if len(pecas) > 1:
+            c.drawString(x, top - ph - 16.5 * mm, ("Avulsas: " + " · ".join(f"{q['n']} {brl(q['p'])}" for q in pecas))[:90])
         cores = ", ".join(cc.get("nome", "") for cc in p.get("cores", []))
         info = " · ".join(t for t in [p.get("tecido"), p.get("tamanhos"), cores] if t)
-        c.drawString(x, top - ph - 17 * mm, info[:80])
+        c.drawString(x, top - ph - 20.5 * mm, info[:80])
     c.showPage()
     c.save()
 
