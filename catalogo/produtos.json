@@ -17,22 +17,74 @@
    "pecas": [
     {
      "n": "Blusa com manga",
-     "p": 65
+     "p": 65,
+     "cores": [
+      "Marrom",
+      "Bege",
+      "Branco",
+      "Vermelho",
+      "Verde sálvia",
+      "Azul-marinho",
+      "Rosa",
+      "Preto"
+     ]
     },
     {
      "n": "Bermuda",
-     "p": 69
+     "p": 69,
+     "cores": [
+      "Bege",
+      "Branco",
+      "Marrom",
+      "Amarelo",
+      "Verde sálvia",
+      "Preto"
+     ]
     }
    ],
    "preco": 134,
    "cores": [
     {
+     "nome": "Marrom",
+     "hex": "#5a2e22"
+    },
+    {
      "nome": "Bege",
      "hex": "#d8cdb8"
+    },
+    {
+     "nome": "Branco",
+     "hex": "#f6f4ee"
+    },
+    {
+     "nome": "Vermelho",
+     "hex": "#d8232f"
+    },
+    {
+     "nome": "Verde sálvia",
+     "hex": "#a9bd8e"
+    },
+    {
+     "nome": "Azul-marinho",
+     "hex": "#1f2a4d"
+    },
+    {
+     "nome": "Rosa",
+     "hex": "#d99aa3"
+    },
+    {
+     "nome": "Preto",
+     "hex": "#1a1a1a"
+    },
+    {
+     "nome": "Amarelo",
+     "hex": "#f2d96f"
     }
    ],
    "fotos": [
-    "img/l01.jpg"
+    "img/l01.jpg",
+    "img/l01c1.jpg",
+    "img/l01c2.jpg"
    ]
   },
   {
@@ -146,22 +198,65 @@
    "pecas": [
     {
      "n": "Colete",
-     "p": 59
+     "p": 59,
+     "cores": [
+      "Branco",
+      "Azul-marinho",
+      "Vermelho",
+      "Rosa claro",
+      "Amarelo",
+      "Azul claro",
+      "Preto"
+     ]
     },
     {
      "n": "Shorts",
-     "p": 69
+     "p": 69,
+     "cores": [
+      "Branco",
+      "Azul-marinho",
+      "Vermelho",
+      "Rosa claro",
+      "Amarelo",
+      "Azul claro",
+      "Preto"
+     ]
     }
    ],
    "preco": 128,
    "cores": [
     {
+     "nome": "Branco",
+     "hex": "#f6f4ee"
+    },
+    {
+     "nome": "Azul-marinho",
+     "hex": "#1f2a4d"
+    },
+    {
+     "nome": "Vermelho",
+     "hex": "#d8232f"
+    },
+    {
+     "nome": "Rosa claro",
+     "hex": "#f0b4b8"
+    },
+    {
+     "nome": "Amarelo",
+     "hex": "#f2d96f"
+    },
+    {
      "nome": "Azul claro",
-     "hex": "#a9cde4"
+     "hex": "#a9d6e0"
+    },
+    {
+     "nome": "Preto",
+     "hex": "#1a1a1a"
     }
    ],
    "fotos": [
-    "img/l06.jpg"
+    "img/l06.jpg",
+    "img/l06c.jpg"
    ]
   },
   {
@@ -221,22 +316,57 @@
    "pecas": [
     {
      "n": "Blusa sem manga",
-     "p": 59
+     "p": 59,
+     "cores": [
+      "Vermelho",
+      "Bege",
+      "Marrom",
+      "Branco",
+      "Azul-marinho"
+     ]
     },
     {
      "n": "Calça",
-     "p": 89
+     "p": 89,
+     "cores": [
+      "Bege",
+      "Vermelho",
+      "Amarelo",
+      "Marrom"
+     ]
     }
    ],
    "preco": 148,
    "cores": [
     {
      "nome": "Vermelho",
-     "hex": "#c8202a"
+     "hex": "#d8232f"
+    },
+    {
+     "nome": "Bege",
+     "hex": "#d8cdb8"
+    },
+    {
+     "nome": "Marrom",
+     "hex": "#5a2e22"
+    },
+    {
+     "nome": "Branco",
+     "hex": "#f6f4ee"
+    },
+    {
+     "nome": "Azul-marinho",
+     "hex": "#1f2a4d"
+    },
+    {
+     "nome": "Amarelo",
+     "hex": "#f2d96f"
     }
    ],
    "fotos": [
-    "img/l09.jpg"
+    "img/l09.jpg",
+    "img/l09c1.jpg",
+    "img/l09c2.jpg"
    ]
   },
   {
@@ -296,19 +426,66 @@
    "pecas": [
     {
      "n": "Vestido",
-     "p": 89
+     "p": 89,
+     "cores": [
+      "Marrom",
+      "Branco",
+      "Bege",
+      "Vermelho",
+      "Verde sálvia",
+      "Azul-marinho",
+      "Amarelo"
+     ]
     }
    ],
    "preco": 89,
    "cores": [
     {
+     "nome": "Marrom",
+     "hex": "#5a2e22"
+    },
+    {
+     "nome": "Branco",
+     "hex": "#f6f4ee"
+    },
+    {
      "nome": "Bege",
      "hex": "#d8cdb8"
+    },
+    {
+     "nome": "Vermelho",
+     "hex": "#d8232f"
+    },
+    {
+     "nome": "Verde sálvia",
+     "hex": "#a9bd8e"
+    },
+    {
+     "nome": "Azul-marinho",
+     "hex": "#1f2a4d"
+    },
+    {
+     "nome": "Amarelo",
+     "hex": "#f2d96f"
     }
    ],
    "fotos": [
-    "img/l12.jpg"
+    "img/l12.jpg",
+    "img/l12c.jpg"
    ]
   }
- ]
+ ],
+ "cores_hex": {
+  "Marrom": "#5a2e22",
+  "Branco": "#f6f4ee",
+  "Bege": "#d8cdb8",
+  "Vermelho": "#d8232f",
+  "Verde sálvia": "#a9bd8e",
+  "Azul-marinho": "#1f2a4d",
+  "Amarelo": "#f2d96f",
+  "Rosa": "#d99aa3",
+  "Preto": "#1a1a1a",
+  "Azul claro": "#a9d6e0",
+  "Rosa claro": "#f0b4b8"
+ }
 }
