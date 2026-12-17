@@ -1,0 +1,13 @@
+{
+ "config": {
+  "whatsapp": "",
+  "minimo": "",
+  "minimoPecas": 0,
+  "minimoValor": 0,
+  "pagamento": "",
+  "envio": "",
+  "endereco": "Bom Retiro – São Paulo",
+  "cnpj": ""
+ },
+ "produtos": []
+}
