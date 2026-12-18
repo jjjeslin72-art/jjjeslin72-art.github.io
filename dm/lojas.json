@@ -1,4 +1,104 @@
 {
- "atualizado": "",
- "lojas": []
+ "atualizado": "2026-12-17",
+ "lojas": [
+  {
+   "h": "cedroelavanda",
+   "n": "Cedro & Lavanda",
+   "c": "Goiânia – GO",
+   "tag": "",
+   "f": 19000,
+   "why": "멀티숍 · '우아함과 단정함' · 전국 발송",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "petitafulo",
+   "n": "Petit à Fulô",
+   "c": "Petrolina – PE",
+   "tag": "",
+   "f": 33000,
+   "why": "멀티숍 · 우아함 강조 · 매일 신상",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "brunadantasmultimarcas",
+   "n": "Bruna Dantas Multimarcas",
+   "c": "Goiânia – GO",
+   "tag": "",
+   "f": 22000,
+   "why": "멀티숍 · 매장+온라인",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "milybrand_",
+   "n": "Mily Brand",
+   "c": "Goiânia – GO",
+   "tag": "",
+   "f": 7662,
+   "why": "멀티숍 · 세련된 여성 대상",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "patyboutiqueofc",
+   "n": "Paty Boutique",
+   "c": "",
+   "tag": "",
+   "f": 18000,
+   "why": "멀티숍 · 매장+온라인 · 전국 발송 (도시는 프로필에서 확인)",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "lfstoremultimarcas_",
+   "n": "LF Store",
+   "c": "Ribeirão Preto – SP",
+   "tag": "",
+   "f": 6347,
+   "why": "멀티숍 · 2019년부터",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "blubrand_loja",
+   "n": "Blu Brand Multimarcas",
+   "c": "Recife / Caruaru – PE",
+   "tag": "",
+   "f": 3793,
+   "why": "온라인 멀티숍 · 전국 발송",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "ellaboutiquepnz",
+   "n": "Ella Boutique",
+   "c": "Petrolina – PE",
+   "tag": "",
+   "f": 5440,
+   "why": "부티크 · 세련된 스타일",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "antenadastoree",
+   "n": "Antenada Store",
+   "c": "Recife (Boa Viagem) – PE",
+   "tag": "",
+   "f": 2002,
+   "why": "매장 · '우아하고 모던한' 룩",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "virallizestore",
+   "n": "Virallize Store",
+   "c": "João Pessoa – PB",
+   "tag": "",
+   "f": 26000,
+   "why": "여성복 매장 · 전국 발송",
+   "added": "2026-12-17"
+  },
+  {
+   "h": "elizabetemultimarcas",
+   "n": "Elizabete Multimarcas",
+   "c": "João Pessoa – PB",
+   "tag": "",
+   "f": 1226,
+   "why": "멀티숍 · 포멀 여성복",
+   "added": "2026-12-17"
+  }
+ ]
 }
