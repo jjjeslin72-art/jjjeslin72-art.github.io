@@ -1,4 +1,19 @@
-# Contas que NÃO devem ser recomendadas de novo (já estão no app ou foram descartadas)
+#
+Contas
+que
+NÃO
+devem
+ser
+recomendadas
+de
+novo
+(já
+estão
+no
+app
+ou
+foram
+descartadas)
 _one_concept
 _thalitastore_
 alc.alice
@@ -95,3 +110,5 @@ ellaboutiquepnz
 antenadastoree
 virallizestore
 elizabetemultimarcas
+paraelas_fashionstore
+lojaestilomodal
