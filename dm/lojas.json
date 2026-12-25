@@ -1,95 +1,95 @@
 {
-  "atualizado": "2026-12-24",
-  "lojas": [
-    {
-      "h": "ellaboutiquepnz",
-      "n": "Ella Boutique",
-      "c": "Petrolina – PE",
-      "tag": "",
-      "f": 7631,
-      "why": "게시물 확인: 미디·롱 원피스 위주, 30~50대 느낌의 우아한 스타일 → 원피스·세트 잘 맞음",
-      "added": "2026-12-19"
-    },
-    {
-      "h": "paraelas_fashionstore",
-      "n": "Para Elas",
-      "c": "Belo Horizonte (Feira Minas) – MG",
-      "tag": "",
-      "f": 12000,
-      "why": "소개글에 '알파이아타리아·리넨·유행 안 타는 옷' · 게시물에 세트·점프수트 → 리넨 세트 딱 맞음",
-      "added": "2026-12-19"
-    },
-    {
-      "h": "lojaestilomodal",
-      "n": "Estilo Modal",
-      "c": "Santa Clara do Sul – RS",
-      "tag": "",
-      "f": 1663,
-      "why": "여러 브랜드(Angel, Amora Café 등)를 사다 파는 멀티숍 = 도매로 사는 가게 확실 · '편안함과 우아함'",
-      "added": "2026-12-19"
-    },
-    {
-      "h": "cedroelavanda",
-      "n": "Cedro & Lavanda",
-      "c": "Goiânia – GO",
-      "tag": "ev",
-      "f": 35100,
-      "why": "게시물 확인: 단정한 롱 원피스 위주(교회 스타일) → 원피스·미디 치마·와이드 바지만 제안(반바지 X)",
-      "added": "2026-12-19"
-    },
-    {
-      "h": "antenadastoree",
-      "n": "Antenada Store",
-      "c": "Recife (Boa Viagem) – PE",
-      "tag": "",
-      "f": 4509,
-      "why": "소개글 '유행 안 타는·활용도 높은 옷, 큐레이션' · 게시물 사진은 못 봄 → 인스타 보기로 확인",
-      "added": "2026-12-19"
-    },
-    {
-      "h": "rosaboutique_bauru",
-      "n": "Rosa Boutique",
-      "c": "Bauru – SP",
-      "tag": "",
-      "f": 44400,
-      "why": "게시물 확인: 단색 점프수트(검정·빨강)·초록 미디 원피스·흰 블라우스, 30~50대 여성 · '합리적 가격' 14년 된 매장 → 단색 원피스·와이드 바지·블라우스 세트 잘 맞음",
-      "added": "2026-12-21"
-    },
-    {
-      "h": "sepia.loja",
-      "n": "Sépia Loja Multimarcas",
-      "c": "Cidade não informada (envia p/ todo Brasil)",
-      "tag": "",
-      "f": 13300,
-      "why": "게시물 확인: 리넨 느낌 셔츠·흰 블라우스·와이드 바지·베이지 니트, 40~50대 우아한 캐주얼 · 멀티숍 → 리넨 세트·셔츠 딱 맞음 (도시·가격대는 DM으로 확인)",
-      "added": "2026-12-21"
-    },
-    {
-      "h": "camafeumultimarcas",
-      "n": "Camafeu Multimarcas",
-      "c": "Divinópolis – MG",
-      "tag": "",
-      "f": 4177,
-      "why": "게시물 확인: 핑크 리넨 셔츠+와이드 바지 세트·흰 조끼+와이드 바지·베이지 세트, 30~50대 우아한 스타일 · 멀티숍(34~52 사이즈) → 리넨 세트·조끼 세트 딱 맞음 (가격대는 DM으로 확인)",
-      "added": "2026-12-22"
-    },
-    {
-      "h": "laramodas_store",
-      "n": "Lara Modas",
-      "c": "Belo Horizonte – MG",
-      "tag": "",
-      "f": 2694,
-      "why": "게시물 확인: 라벤더 블라우스+롱스커트 세트·카멜 블라우스+와이드 바지 세트·단색 원피스, 대중적 가격 · 쇼룸+온라인 판매 → 세트·와이드 바지·원피스 잘 맞음",
-      "added": "2026-12-22"
-    },
-    {
-      "h": "lojagerbella",
-      "n": "Gerbella Multimarcas Feminina",
-      "c": "Grande São Paulo (DDD 11) – SP",
-      "tag": "",
-      "f": 11400,
-      "why": "게시물 확인: 빨강 민소매 블라우스+버뮤다 세트·흰 조끼+빨강 와이드 바지·주황 민소매+흰 바지, 30~40대 우아한 캐주얼 · 2013년부터 멀티숍 → 리넨 세트·조끼 세트·와이드 바지 딱 맞음",
-      "added": "2026-12-24"
-    }
-  ]
+ "atualizado": "2026-12-25",
+ "lojas": [
+  {
+   "h": "ellaboutiquepnz",
+   "n": "Ella Boutique",
+   "c": "Petrolina – PE",
+   "tag": "",
+   "f": 7631,
+   "why": "게시물 확인: 미디·롱 원피스 위주, 30~50대 느낌의 우아한 스타일 → 원피스·세트 잘 맞음",
+   "added": "2026-12-19"
+  },
+  {
+   "h": "paraelas_fashionstore",
+   "n": "Para Elas",
+   "c": "Belo Horizonte (Feira Minas) – MG",
+   "tag": "",
+   "f": 12000,
+   "why": "소개글에 '알파이아타리아·리넨·유행 안 타는 옷' · 게시물에 세트·점프수트 → 리넨 세트 딱 맞음",
+   "added": "2026-12-19"
+  },
+  {
+   "h": "lojaestilomodal",
+   "n": "Estilo Modal",
+   "c": "Santa Clara do Sul – RS",
+   "tag": "",
+   "f": 1663,
+   "why": "여러 브랜드(Angel, Amora Café 등)를 사다 파는 멀티숍 = 도매로 사는 가게 확실 · '편안함과 우아함'",
+   "added": "2026-12-19"
+  },
+  {
+   "h": "cedroelavanda",
+   "n": "Cedro & Lavanda",
+   "c": "Goiânia – GO",
+   "tag": "ev",
+   "f": 35100,
+   "why": "게시물 확인: 단정한 롱 원피스 위주(교회 스타일) → 원피스·미디 치마·와이드 바지만 제안(반바지 X)",
+   "added": "2026-12-19"
+  },
+  {
+   "h": "antenadastoree",
+   "n": "Antenada Store",
+   "c": "Recife (Boa Viagem) – PE",
+   "tag": "",
+   "f": 4509,
+   "why": "소개글 '유행 안 타는·활용도 높은 옷, 큐레이션' · 게시물 사진은 못 봄 → 인스타 보기로 확인",
+   "added": "2026-12-19"
+  },
+  {
+   "h": "rosaboutique_bauru",
+   "n": "Rosa Boutique",
+   "c": "Bauru – SP",
+   "tag": "",
+   "f": 44400,
+   "why": "게시물 확인: 단색 점프수트(검정·빨강)·초록 미디 원피스·흰 블라우스, 30~50대 여성 · '합리적 가격' 14년 된 매장 → 단색 원피스·와이드 바지·블라우스 세트 잘 맞음",
+   "added": "2026-12-21"
+  },
+  {
+   "h": "sepia.loja",
+   "n": "Sépia Loja Multimarcas",
+   "c": "Cidade não informada (envia p/ todo Brasil)",
+   "tag": "",
+   "f": 13300,
+   "why": "게시물 확인: 리넨 느낌 셔츠·흰 블라우스·와이드 바지·베이지 니트, 40~50대 우아한 캐주얼 · 멀티숍 → 리넨 세트·셔츠 딱 맞음 (도시·가격대는 DM으로 확인)",
+   "added": "2026-12-21"
+  },
+  {
+   "h": "camafeumultimarcas",
+   "n": "Camafeu Multimarcas",
+   "c": "Divinópolis – MG",
+   "tag": "",
+   "f": 4177,
+   "why": "게시물 확인: 핑크 리넨 셔츠+와이드 바지 세트·흰 조끼+와이드 바지·베이지 세트, 30~50대 우아한 스타일 · 멀티숍(34~52 사이즈) → 리넨 세트·조끼 세트 딱 맞음 (가격대는 DM으로 확인)",
+   "added": "2026-12-22"
+  },
+  {
+   "h": "laramodas_store",
+   "n": "Lara Modas",
+   "c": "Belo Horizonte – MG",
+   "tag": "",
+   "f": 2694,
+   "why": "게시물 확인: 라벤더 블라우스+롱스커트 세트·카멜 블라우스+와이드 바지 세트·단색 원피스, 대중적 가격 · 쇼룸+온라인 판매 → 세트·와이드 바지·원피스 잘 맞음",
+   "added": "2026-12-22"
+  },
+  {
+   "h": "lojagerbella",
+   "n": "Gerbella Multimarcas Feminina",
+   "c": "Grande São Paulo (DDD 11) – SP",
+   "tag": "",
+   "f": 11400,
+   "why": "게시물 확인: 빨강 민소매 블라우스+버뮤다 세트·흰 조끼+빨강 와이드 바지·주황 민소매+흰 바지, 30~40대 우아한 캐주얼 · 2013년부터 멀티숍 → 리넨 세트·조끼 세트·와이드 바지 딱 맞음",
+   "added": "2026-12-24"
+  }
+ ]
 }
